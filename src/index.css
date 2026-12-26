@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #080910;
+    background-image:
+      radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.08), transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.1), transparent 42%),
+      radial-gradient(circle at 50% 85%, rgba(236, 72, 153, 0.06), transparent 45%);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-strong {
+  background: rgba(12, 15, 26, 0.78);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-gradient-text {
+  background: linear-gradient(90deg, #38bdf8 0%, #818cf8 45%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.neon-btn-primary {
+  background: linear-gradient(135deg, #22d3ee 0%, #8b5cf6 55%, #d946ef 100%);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.35), 0 0 40px rgba(168, 85, 247, 0.25);
+}
+
+.neon-btn-primary:hover {
+  box-shadow: 0 0 32px rgba(56, 189, 248, 0.55), 0 0 54px rgba(168, 85, 247, 0.4);
+}
+
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-vinyl {
+  animation: vinyl-spin 10s linear infinite;
+}
+
+.animate-vinyl-paused {
+  animation: vinyl-spin 10s linear infinite;
+  animation-play-state: paused;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}
